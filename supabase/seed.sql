@@ -554,7 +554,18 @@ begin
     ('cccccccc-cccc-cccc-cccc-cccccccc0056', demo_user_id, 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbb0005', 10000, '2026-05-14', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', null),
     ('cccccccc-cccc-cccc-cccc-cccccccc0057', demo_user_id, 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbb0002', 22000, '2026-05-15', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', null),
     ('cccccccc-cccc-cccc-cccc-cccccccc0058', demo_user_id, 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbb0004', 16000, '2026-05-16', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', null),
-    ('cccccccc-cccc-cccc-cccc-cccccccc0059', demo_user_id, 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbb0006', 20000, '2026-05-18', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', null);
+    ('cccccccc-cccc-cccc-cccc-cccccccc0059', demo_user_id, 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbb0006', 20000, '2026-05-18', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', null),
+    -- 2027-01 (10 sessions)
+    ('cccccccc-cccc-cccc-cccc-cccccccc0060', demo_user_id, 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbb0002', 24000, '2027-01-04', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', null),
+    ('cccccccc-cccc-cccc-cccc-cccccccc0061', demo_user_id, 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbb0004', 12000, '2027-01-06', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', null),
+    ('cccccccc-cccc-cccc-cccc-cccccccc0062', demo_user_id, 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbb0006', 32000, '2027-01-08', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', null),
+    ('cccccccc-cccc-cccc-cccc-cccccccc0063', demo_user_id, 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbb0007', 18000, '2027-01-11', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', null),
+    ('cccccccc-cccc-cccc-cccc-cccccccc0064', demo_user_id, 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbb0001', 14000, '2027-01-12', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', null),
+    ('cccccccc-cccc-cccc-cccc-cccccccc0065', demo_user_id, 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbb0003', 28000, '2027-01-13', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', null),
+    ('cccccccc-cccc-cccc-cccc-cccccccc0066', demo_user_id, 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbb0005', 10000, '2027-01-14', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', null),
+    ('cccccccc-cccc-cccc-cccc-cccccccc0067', demo_user_id, 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbb0002', 22000, '2027-01-15', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', null),
+    ('cccccccc-cccc-cccc-cccc-cccccccc0068', demo_user_id, 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbb0004', 16000, '2027-01-16', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', null),
+    ('cccccccc-cccc-cccc-cccc-cccccccc0069', demo_user_id, 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbb0006', 20000, '2027-01-18', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', null);
 
   -- -------------------------------------------------------------------------
   -- Action-signal sessions (trigger lapsed_repeat, new_client, in_progress)
@@ -625,7 +636,9 @@ begin
     ('dddddddd-dddd-dddd-dddd-dddddddd0014', demo_user_id, 'Miscellaneous studio supplies', 'miscellaneous', 3400, 'GBP', '2026-04-02', null, null, null, now(), now()),
     ('dddddddd-dddd-dddd-dddd-dddddddd0015', demo_user_id, 'Black cartridge pack x50', 'cartridges',       2800, 'GBP', '2026-04-09', null, null, null, now(), now()),
     ('dddddddd-dddd-dddd-dddd-dddddddd0016', demo_user_id, 'Miscellaneous studio supplies', 'miscellaneous', 3400, 'GBP', '2026-05-05', null, null, null, now(), now()),
-    ('dddddddd-dddd-dddd-dddd-dddddddd0017', demo_user_id, 'Black cartridge pack x50', 'cartridges',       2800, 'GBP', '2026-05-09', null, null, null, now(), now());
+    ('dddddddd-dddd-dddd-dddd-dddddddd0017', demo_user_id, 'Black cartridge pack x50', 'cartridges',       2800, 'GBP', '2026-05-09', null, null, null, now(), now()),
+    ('dddddddd-dddd-dddd-dddd-dddddddd0018', demo_user_id, 'Miscellaneous studio supplies', 'miscellaneous', 3400, 'GBP', '2027-01-05', null, null, null, now(), now()),
+    ('dddddddd-dddd-dddd-dddd-dddddddd0019', demo_user_id, 'Black cartridge pack x50', 'cartridges', 2800, 'GBP', '2027-01-09', null, null, null, now(), now());
 
   -- -------------------------------------------------------------------------
   -- Timezone test user (Asia/Tokyo, UTC+9) — used for date boundary QA
